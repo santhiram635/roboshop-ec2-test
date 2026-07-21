@@ -1,5 +1,5 @@
 variable "ami_id" {
-    default = "ami-09c813fb71547fc4f"
+    default = "ami-0220d79f3f480ecf5"
 }
 
 variable "instance_type" {
@@ -7,7 +7,7 @@ variable "instance_type" {
 }
 
 variable "aws_security_group" {
-  default = ["sg-0d64a143e0c4e9ecb"]
+  default = ["sg-04eea70f920ee6e11"]
 }
 
 variable "tags" {
